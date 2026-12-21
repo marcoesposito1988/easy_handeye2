@@ -21,7 +21,7 @@
 
     <exec_depend>rclpy</exec_depend>
     <exec_depend>tf2_ros</exec_depend>
-    <exec_depend>python-transforms3d-pip</exec_depend>
+    <exec_depend>python3-transforms3d</exec_depend>
     <exec_depend>python3-opencv</exec_depend>
 
     <exec_depend version_gte="0.2.19">python_qt_binding</exec_depend>
